@@ -43,6 +43,8 @@ Fill in the form.
 ![Form: the app](../images/en/dev-new-1.jpg)
 
 - **Name** — as on Google Play.
+- **App icon** (optional) — best is the same 512 × 512 file you use in Play Console. Everyone sees it in the catalog;
+  without an icon the site shows the first letters of the name.
 - **Package (applicationId)** — exactly as in Play Console, for example `com.company.app`. It cannot be changed
   after listing: tester links are built from it.
 - **Short description** — one or two sentences for the catalog card.
