@@ -202,7 +202,8 @@ In the first release after going to production, remove the dependency and the `T
 ## 6. During the test
 
 Lower in the dashboard, the tester list: step (joined, in the group, opened the app), days 1–14, check-in source,
-feedback.
+feedback. The list has three groups: “Testing now”, “Completed the test” and “Did not complete”. The last one is
+collapsed: press its title to see who did not finish and why. They do not take up places in the test.
 
 ![Testers in the dashboard](../images/en/dev-app-testers.jpg)
 
