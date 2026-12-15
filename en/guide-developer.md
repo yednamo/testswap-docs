@@ -55,10 +55,13 @@ Fill in the form.
 ![Form: access and verification](../images/en/dev-new-2.jpg)
 
 - **Access to the closed test**: choose **Google Group** and paste the group address or link from step 2. “Email
-  list” means you add every tester’s email in Play Console by hand, and only then their test starts.
+  list” means you add every tester’s email in Play Console by hand, and only then their test starts. The email
+  and the “Access granted” button are in the app dashboard and in your chat with the tester. Until someone starts
+  testing, you can switch from the email list to Google Group: open “Edit”, choose the group and save. The tests of
+  those who were waiting start at once, so add the group in Play Console first.
 - **Participation check**: **With SDK** (the app confirms installs and days itself through Google Play
-  Integrity, see section 5) or **Without SDK** (the tester checks in every day on the site). The mode can be
-  changed only while nobody has joined yet.
+  Integrity, see section 5) or **Without SDK** (the tester checks in every day on the site). The
+  participation check can be changed only while nobody has joined yet.
 
 ![Form: testers](../images/en/dev-new-3.jpg)
 
