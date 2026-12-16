@@ -70,3 +70,7 @@ conversation. The chat does not replace feedback: points are awarded only for fe
 
 If you haven’t opened the app today, you get an email after 7 pm your time. You can turn reminders off
 for a single test or entirely in settings, and via the link in the email.
+
+Reminders, chat messages and tasks from the developer can also come as phone notifications: Settings → “Turn on for
+this phone” (in Chrome on Android). Notifications and emails are turned on separately; the checkbox on the test page
+turns off both for that test.

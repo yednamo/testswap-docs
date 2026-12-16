@@ -216,6 +216,12 @@ collapsed: press its title to see who did not finish and why. They do not take u
   automatically.
 - **Messages**: the button next to a tester opens a private chat. All conversations are on the “Messages” page
   (the envelope in the header).
+- **Tasks for testers**: the panel above the list. Write what to check (for example, after releasing a new version),
+  tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test gets the task as a phone
+  notification or an email. Below you see who has done it, who has a problem and who has not answered. You can send
+  one task a day. Do not ask for Google Play ratings or reviews: rewarding them breaks Google’s rules.
+- **Phone notifications**: “Settings” → “Turn on for this phone” (in Chrome on Android). You will get testers’
+  messages and news about new testers.
 - **Remove from test**: if a tester did not install the app. One who has already checked in can be removed only
   until day 3.
 - **Pause** stops recruiting, running tests continue. **Close app** — only after applying in Play Console: until

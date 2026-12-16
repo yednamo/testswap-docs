@@ -81,7 +81,17 @@ on the test page, on that same phone: the app opens and receives your tag.
 If the test started at 18:00 or later in your time zone, the first day is the next one. You can miss at most 2
 days. If the app has not been opened by the end of day 3, the participation closes on its own and the spot goes
 to someone else (a warning email comes on day 2). In the evening, if the day is not checked in yet, the site
-reminds you by email.
+reminds you by email or with a phone notification.
+
+**Phone notifications.** On your phone, open **“Settings”** in Chrome (the menu with your name at the top), press
+**“Turn on for this phone”**, then **“Allow”**. No separate app is needed. There you can also choose what to
+receive (the 19:00 reminder, chat messages, tasks, test changes) and try it with **“Send a test one”**.
+Notifications do not work on iPhone yet; emails still do.
+
+**Tasks from the developer.** The developer may ask you to check something, for example a new version: a **“Task
+from the developer”** card appears on the test page. Check it and press **“Done”** or **“There is a problem”** (then
+describe what happened or add a photo). Only the developer sees your answer. The task does not affect the test
+result or points.
 
 ## 7. Write feedback
 
