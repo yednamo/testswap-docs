@@ -43,6 +43,7 @@ You can have up to 3 open apps at a time.
 ## 3. Points
 
 One tester costs **12 points**: 10 are charged when they complete the test, 2 when you accept their feedback.
+For a partial test you pay 1 point for every checked-in day above 2, and 1 point for each accepted task answer.
 Your balance can go down to **−180** (15 testers), so you can list your first app right away and pay back by testing others.
 While the reserve for current testers does not fit the limit, new testers cannot join.
 

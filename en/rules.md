@@ -4,6 +4,9 @@
 |---|---|
 | 14 days of testing (tester) | +10 |
 | Accepted feedback (tester) | +2 |
+| Partial test (tester, at least 7 checked-in days) | +1 for every checked-in day above 2 |
+| Site bonus for a full test at the Reliable and Veteran levels | +2 |
+| Accepted task answer (tester) | +1 from the developer and +1 from the site (bonus for the first 3 tasks of a test) |
 | One tester for your app (developer) | −12 |
 | Lowest allowed balance | −180 |
 
@@ -23,7 +26,17 @@
   closes the test, you get an email saying you can leave.
 - Feedback without the developer’s decision for 3 days is accepted automatically. Rejected feedback can be rewritten
   once; a second rejection is reviewed by a moderator, who can revoke the test and refund the points.
-- At a time: up to 5 tests per tester, up to 3 open apps per developer.
+- Partial test: if more than 2 days were missed but at least 7 were checked in, the tester did not leave and wrote
+  feedback, they get 1 point for every checked-in day above 2 (7 days: 5 points, 11 days: 9), and the developer pays
+  the same. In reputation such a test counts as not completed.
+- Tasks: a developer can give testers a task once a day. An accepted answer (the developer pressed “Accept”, or
+  3 days passed without a decision) gives the tester 1 point from the developer and 1 point from the site (the site
+  bonus is for the first 3 tasks of a test). Task points are awarded when the test ends (fully or partially).
+  Rewarding ratings or reviews on Google Play is against Google’s rules.
+- At a time: how many tests a tester can run depends on their level (from 10 to 20, see “Levels”); a developer can
+  have up to 3 open apps.
+- A developer can accept only experienced testers (at least one completed test) for an app: newcomers then do not see
+  this app in the catalogue.
 - If a developer deletes their Yednamo account, their apps are closed and the running tests end without points;
   already completed tests and awarded points are kept.
 - Points have no monetary value and cannot be exchanged for money.
@@ -38,8 +51,27 @@ grant access, closed the app, or the participation was closed because the app wa
 If a tester returned to an app after leaving, only the latest participation counts: someone who came back and
 completed the test gets no minus for the first attempt.
 
-- **Newcomer**: no completed test yet and no tester who completed.
-- **Reliable**: 5 completed tests as a tester, or 12 testers who completed as a developer, and no reports.
+### Tester levels
+
+The level comes from completed tests and the share of completed tests among all of them (tests not completed through
+no fault of the tester do not count). The level sets how many tests you can run at a time. The limits are generous
+while there are few developers and may go down later.
+
+| Level | Condition | Tests at a time | Site bonus for a full test |
+|---|---|---|---|
+| Newcomer | no completed test yet | 10 | — |
+| Member | 1 completed test | 12 | — |
+| Experienced | 5 completed and at least 80% completed | 15 | — |
+| Reliable | 10 completed and at least 90% completed | 20 | +2 |
+| Veteran | 25 completed and at least 90% completed | 20 | +2 |
+
+The Reliable and Veteran levels allow at most 1 confirmed report for every 10 completed tests. A developer gets the
+“Reliable” badge when 12 of their testers completed the test and there are no confirmed reports against them.
+
+### Reports
+
+A moderator reviews each report; until the decision it has no effect. A confirmed report counts in the reputation of
+the person reported. Anyone with 3 rejected reports within 30 days temporarily cannot file reports.
 
 After a completed test, each side can press “Recommend” for the other. A recommendation is positive only, with no
 text and no reply; it can be withdrawn. A developer’s profile is visible to everyone, a tester’s profile only to

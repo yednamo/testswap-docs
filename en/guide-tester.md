@@ -14,11 +14,16 @@ Do everything from the phone you will install the app on: links then open straig
 Open https://testswap.yednamo.com/en and press **“Sign in”**. Sign-in is via Google (Yednamo ID). Use the Google
 account that is set up in Google Play on your phone: that is the account Google must see in the testers group.
 
+Until you start your first test, the home page and the **“My tests”** tab show the app that needs testers the
+most right now, with a **“Start testing”** button. The next day and three days later we send an email with such
+apps; you can unsubscribe with the link in it.
+
 ## 2. Pick an app in the catalog
 
 The **“Catalog”** tab. A card shows the category, the verification mode (“With SDK” or “Without SDK”), how many
-points the test gives, the minimum Android version and how many places are left. The filters at the top help
-you choose.
+points the test gives, the minimum Android version, the app languages and how many places are left. The filters at
+the top help you choose, including “App language”: it shows apps in your language, apps without text and apps whose
+languages are not set yet.
 
 ![App catalog](../images/en/catalog.jpg)
 
@@ -29,7 +34,9 @@ test”**. The site remembers your time zone: test days are counted in it.
 
 ![App page](../images/en/app-join.jpg)
 
-You can run up to 5 tests at a time.
+How many tests you can run at a time depends on your level: a newcomer gets 10, then 12, 15 and up to 20. The level
+grows with every completed test and is shown on your profile. Some developers only accept testers who have completed
+at least one test: newcomers do not see such apps in the catalog.
 
 ## 4. Join the Google testers group
 
@@ -90,8 +97,10 @@ Notifications do not work on iPhone yet; emails still do.
 
 **Tasks from the developer.** The developer may ask you to check something, for example a new version: a **“Task
 from the developer”** card appears on the test page. Check it and press **“Done”** or **“There is a problem”** (then
-describe what happened or add a photo). Only the developer sees your answer. The task does not affect the test
-result or points.
+describe what happened or add a photo). Only the developer sees your answer. If the developer accepts your answer (or
+it is accepted automatically after 3 days), you get **+1 point** from the developer and **+1 point** from the site for
+each task (the site bonus covers the first 3 tasks of a test). Task points arrive when the test ends. Tasks do not
+affect whether the test itself counts.
 
 ## 7. Write feedback
 
@@ -117,8 +126,16 @@ the header opens **“Messages”**, conversations with developers; the number o
 ## 9. After 14 days
 
 The test counts if 14 days have passed, at most 2 were missed and there is feedback (in SDK mode, also at least
-one confirmed install). You get **+10 points**, and **+2** for accepted feedback. Points are needed to list your
-own app.
+one confirmed install). You get **+10 points**, and **+2** for accepted feedback. Testers at the Reliable and Veteran
+levels get another **+2** from the site for every full test. Points are needed to list your own app.
+
+**Partial test.** If more than 2 days were missed but the app was opened on at least 7 days, you stayed in the test
+and wrote feedback, you get **1 point for each checked-in day above 2** (7 days — 5 points, 11 days — 9), plus +2 for
+accepted feedback. On your profile such a test counts as not completed.
+
+Why no points just for staying in the group: for production access Google only requires testers to stay opted in to
+the closed test for 14 days in a row. But TestSwap points are earned for using the app: otherwise the service would
+turn into “join and forget”, and developers would not get real feedback.
 
 **Do not leave the Google group and do not opt out of the test on Google Play** until the developer closes the
 test: Google counts only those who stay in the test. We will email you when you can leave. You can uninstall the
