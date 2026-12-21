@@ -43,7 +43,9 @@ Sign in at https://testswap.yednamo.com with Google (Yednamo ID). One account wo
 
 - SDK mode: the app confirmed the installation through Google Play Integrity at least once.
 
-A completed test earns **+10 points**, accepted feedback another **+2**.
+A completed test earns **+10 points**, accepted feedback another **+2**. A partial test (at least 7 checked-in days,
+feedback, did not leave) earns 1 point for every checked-in day above 2, and accepted task answers earn +1 from the
+developer and +1 from the site. Details: [Rules and points](rules.md).
 If the developer enabled showing feedback, your accepted feedback with your name may appear on the public app page
 and on the “Launched” showcase. Write feedback that can be shown.
 If the developer does not respond to your feedback within 3 days, it is accepted automatically. If the developer
@@ -60,7 +62,7 @@ conversation. The chat does not replace feedback: points are awarded only for fe
 
 ## Limits
 
-- At most 5 tests at a time.
+- How many tests you can run at a time depends on your level: from 10 for a newcomer to 20 (see [Rules and points](rules.md#tester-levels)).
 - You can leave a test at any time, but you will not get points for it.
 - You can return to the same app once if you left on your own, did not open the app within 3 days, or the developer
   did not grant access within 7 days. The test then starts over: a new 14 days, earlier check-ins do not count.

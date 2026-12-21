@@ -51,6 +51,8 @@ Fill in the form.
 - **What to test** — specific scenarios (“create a note with a reminder and check the notification”). Without
   this, feedback will be generic.
 - **Category** and **minimum Android version** — as in Play Console. SDK mode needs Android 8+.
+- **App interface languages** — the languages the app can be used in (not the Google Play listing languages), or
+  “No text”. Testers filter the catalog by language.
 
 ![Form: access and verification](../images/en/dev-new-2.jpg)
 
@@ -96,7 +98,8 @@ Where to get the keys:
 3. The downloaded file has two base64 lines: the **decryption key** and the **verification key**. Paste them into
    the matching fields on TestSwap and press **“Save keys”**.
 
-The decryption key is stored encrypted and never shown again. More: [SDK](sdk.md#1-play-integrity-keys) and
+The decryption key is stored encrypted and never shown again. More:
+[SDK](sdk.md#1-play-integrity-keys) and
 [Google’s documentation](https://developer.android.com/google/play/integrity/classic).
 
 ## 5. SDK: where to get it and how to add it
@@ -219,7 +222,15 @@ collapsed: press its title to see who did not finish and why. They do not take u
 - **Tasks for testers**: the panel above the list. Write what to check (for example, after releasing a new version),
   tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test gets the task as a phone
   notification or an email. Below you see who has done it, who has a problem and who has not answered. You can send
-  one task a day. Do not ask for Google Play ratings or reviews: rewarding them breaks Google’s rules.
+  one task a day. Each answer has an **“Accept”** button: the tester gets 1 point from you and 1 point from the site
+  (the site bonus covers the first 3 tasks of a test) when they finish the test. Without your decision the answer is
+  accepted automatically after 3 days. So do not ask for Google Play ratings or reviews: rewarding them breaks
+  Google’s rules.
+- **Partial test**: if a tester missed more than 2 days, a hint next to them shows what they can still earn. For a
+  partial test (at least 7 checked-in days, feedback, did not leave) you pay 1 point for each checked-in day above 2
+  instead of 10.
+- **Experienced testers only**: a checkbox in the app settings. Then only testers who have completed at least one
+  test can join; newcomers will not see the app in the catalog. Recruiting may be slower.
 - **Phone notifications**: “Settings” → “Turn on for this phone” (in Chrome on Android). You will get testers’
   messages and news about new testers.
 - **Remove from test**: if a tester did not install the app. One who has already checked in can be removed only
@@ -230,8 +241,9 @@ collapsed: press its title to see who did not finish and why. They do not take u
 ## 7. Google’s questionnaire
 
 Once 12 testers have completed 14 days, Play Console offers a questionnaire about the test. The **“Draft answers
-for Google”** button in the dashboard turns statistics and feedback into draft answers (Ukrainian or English):
-copy, review and add what you changed after the feedback.
+for Google”** button in the dashboard turns statistics, feedback and answers to tasks into draft answers
+(Ukrainian or English): copy, review and add what you changed after the feedback. As soon as someone completes the
+test, a reminder about the draft appears at the top of the app dashboard.
 
 ![Draft answers for Google](../images/en/dev-report.jpg)
 
