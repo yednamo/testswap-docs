@@ -117,7 +117,12 @@ Without a decision within 3 days it is accepted automatically.
 ## 8. My tests and messages
 
 The **“My tests”** tab shows running tests (day, whether today is checked in) and finished ones. The envelope in
-the header opens **“Messages”**, conversations with developers; the number on the envelope is unread messages.
+the header opens **“Messages”**, conversations with developers; the number on the envelope is unread messages. One
+person is one row; if you test several of their apps or they test yours, each app’s conversation is a tab at the top.
+
+A developer may ask **“Are you still in the test?”**: a card appears on the test page. Press “Yes, I’m in the test”.
+If you left the Google Play test after 14 days, answer “No” honestly, and when you join again (the links are in the
+card), press “I’m back in the test”: Google counts 14 days from that day.
 
 ![My tests](../images/en/my-tests.jpg)
 
