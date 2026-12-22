@@ -9,7 +9,9 @@ in a row. After that, Play Console shows a questionnaire about the test and you 
 
 1. Upload a build to the **Closed testing** track (Testing → Closed testing).
 2. Choose how testers get access:
-   - **Google Group (recommended)**. Create a group at https://groups.google.com that anyone can join.
+   - **Google Group (recommended)**. Create a group at https://groups.google.com with “Who can search for group”
+     set to “Anyone on the web” and “Who can join group” set to “Anyone can join” (a new group is hidden by default).
+     TestSwap checks the group as soon as you paste the link in the app form.
      In Play Console: Closed testing → Testers → add the group address (`name@googlegroups.com`).
      Testers join the group themselves.
    - **Email list**. Create a tester list in Play Console. When someone joins on TestSwap, you get an email and
