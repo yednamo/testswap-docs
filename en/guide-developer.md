@@ -213,15 +213,26 @@ In the first release after going to production, remove the dependency and the `T
 
 ## 6. During the test
 
+Above the funnel is the **“12 testers → 14 days” counter**: how many TestSwap testers are in the test now (opened
+the app and didn’t leave) and the date when the 12th of them finishes their 14 days. Apply for production access
+after that date: Play Console data updates with a delay. The counter can’t see testers who aren’t from TestSwap or
+who left the group on Google, so check the total in Play Console. If it shows fewer people, press **“Ask ‘Are you
+still in the test?’”**: testers get a notification and answer with one tap (at most once every 3 days; those who
+confirmed in the last 7 days aren’t asked). Those who say they left aren’t counted; those who joined again start
+14 days over for Google, and the counter counts them from the day they came back.
+
 Lower in the dashboard, the tester list: step (joined, in the group, opened the app), days 1–14, check-in source,
-feedback. The list has three groups: “Testing now”, “Completed the test” and “Did not complete”. The last one is
-collapsed: press its title to see who did not finish and why. They do not take up places in the test.
+feedback and counter marks (“hasn’t opened for N days in a row”, “14 days completed”, the answer to the request).
+The list has groups: “Testing now”, “Completed the test”, “Finished without full points” (may leave the group, check
+in Play Console), “Left the test on Google” and “Did not complete”. The last one is collapsed: press its title to
+see who did not finish and why. They do not take up places in the test.
 
 ![Testers in the dashboard](../images/en/dev-app-testers.jpg)
 
 - **Feedback**: press “Accept” or “Reject” with an explanation. Without a decision within 3 days it is accepted
   automatically.
-- **Messages**: the button next to a tester opens a private chat. All conversations are on the “Messages” page
+- **Messages**: the button next to a tester opens a private chat (one person is one row on the “Messages” page, and
+  conversations about different apps with them are tabs). All conversations are on the “Messages” page
   (the envelope in the header).
 - **Tasks for testers**: the panel above the list. Write what to check (for example, after releasing a new version),
   tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test gets the task as a phone
