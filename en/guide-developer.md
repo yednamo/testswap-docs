@@ -20,9 +20,10 @@ This happens on Google’s side, before or after listing on TestSwap.
 
 1. In [Play Console](https://play.google.com/console) open the app → **Testing → Closed testing** and create a
    track if there is none yet.
-2. Create a Google Group for testers: https://groups.google.com → **Create group**. Under “Who can join the group”
-   choose **“Anyone on the web can join”**; conversations can be hidden. Note the group address,
-   `name@googlegroups.com`.
+2. Create a Google Group for testers: https://groups.google.com → **Create group**. In the privacy settings set
+   **“Who can search for group”** to **“Anyone on the web”** and **“Who can join group”** to **“Anyone can join”**.
+   A new group is hidden and invite-only by default, so without these changes testers can’t join. Conversations
+   can be hidden. Note the group address, `name@googlegroups.com`.
 3. In Play Console, on the closed testing page press **Manage track** → **Testers** tab → choose **Google Groups**,
    enter the group address and **Save changes**. You do not need the “Copy link” from there: TestSwap builds it
    from the package name.
@@ -61,6 +62,9 @@ Fill in the form.
   and the “Access granted” button are in the app dashboard and in your chat with the tester. Until someone starts
   testing, you can switch from the email list to Google Group: open “Edit”, choose the group and save. The tests of
   those who were waiting start at once, so add the group in Play Console first.
+  As soon as you paste the link, TestSwap checks the group “as an outsider”: whether it’s visible and whether
+  people can join without approval. If not, it says under the field what to change, and asks again before saving.
+  After you fix the settings, we keep re-checking the group for a few minutes. The same check is in the app dashboard.
 - **Participation check**: **With SDK** (the app confirms installs and days itself through Google Play
   Integrity, see section 5) or **Without SDK** (the tester checks in every day on the site). The
   participation check can be changed only while nobody has joined yet.
