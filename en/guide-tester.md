@@ -114,6 +114,11 @@ the feedback.
 The developer accepts the feedback or rejects it with an explanation; rejected feedback can be rewritten once.
 Without a decision within 3 days it is accepted automatically.
 
+**When to write.** You can write feedback at any time during the test. If there is none after day 14, you have 3 more days
+(days 15–17), provided the app was opened on at least 7 days. You can change the feedback until the developer accepts it or
+the test ends. If the feedback is already there, the test is settled right after day 14, so add your overall impressions
+before that.
+
 ## 8. My tests and messages
 
 The **“My tests”** tab shows running tests (day, whether today is checked in) and finished ones. The envelope in
