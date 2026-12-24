@@ -15,8 +15,8 @@ Open https://testswap.yednamo.com/en and press **“Sign in”**. Sign-in is via
 account that is set up in Google Play on your phone: that is the account Google must see in the testers group.
 
 Until you start your first test, the home page and the **“My tests”** tab show the app that needs testers the
-most right now, with a **“Start testing”** button. The next day and three days later we send an email with such
-apps; you can unsubscribe with the link in it.
+most right now, with a **“Start testing”** button. To get such tips by email, turn on “Tips for
+newcomers” in the settings.
 
 ## 2. Pick an app in the catalog
 
@@ -117,17 +117,25 @@ Without a decision within 3 days it is accepted automatically.
 **When to write.** You can write feedback at any time during the test. If there is none after day 14, you have 3 more days
 (days 15–17), provided the app was opened on at least 7 days. You can change the feedback until the developer accepts it or
 the test ends. If the feedback is already there, the test is settled right after day 14, so add your overall impressions
-before that.
+before that. If there is no feedback, the site reminds you by email or phone notification on the evening of day 15.
 
 ## 8. My tests and messages
 
-The **“My tests”** tab shows running tests (day, whether today is checked in) and finished ones. The envelope in
+At the top of the **“My tests”** tab is **“What to do today”**: a day you can no longer miss, an app that is not linked
+yet, feedback, a developer’s question or task. The tab itself shows how many things there are. Below are running tests (day, whether today is checked in) and finished ones. The envelope in
 the header opens **“Messages”**, conversations with developers; the number on the envelope is unread messages. One
 person is one row; if you test several of their apps or they test yours, each app’s conversation is a tab at the top.
 
 A developer may ask **“Are you still in the test?”**: a card appears on the test page. Press “Yes, I’m in the test”.
 If you left the Google Play test after 14 days, answer “No” honestly, and when you join again (the links are in the
 card), press “I’m back in the test”: Google counts 14 days from that day.
+
+**Private chats.** “Messages” has two tabs: “Testing” and **“Private chats”**. To write to a person outside a test,
+open their profile and press **“Write”**: they get a request, and the chat starts when they agree. In the “⋮” menu you
+can pin a chat, turn off its notifications, give the person your own name or block them. Report an offensive message
+with the flag next to it.
+
+**The bell** next to the chat list opens the email settings: emails about tests are on, the rest you turn on yourself.
 
 ![My tests](../images/en/my-tests.jpg)
 
@@ -154,4 +162,5 @@ app in the meantime.
 You can leave a test at any time with the button on the test page, but no points are awarded. You can return to
 the same app once.
 
-Questions: support@yednamo.com or the [Telegram group](https://t.me/testswap_yednamo).
+Questions: the [Support](https://testswap.yednamo.com/en/support) page in the site menu, in any language. If you cannot sign in, write to
+support@yednamo.com. There is also a [Telegram group](https://t.me/testswap_yednamo).

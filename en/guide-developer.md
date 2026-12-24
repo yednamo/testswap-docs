@@ -88,7 +88,8 @@ app. Below, the **“Play Console setup”** panel with the group address to add
 ![Play Console setup and the SDK key](../images/en/dev-app-setup.jpg)
 
 For SDK mode the **“Google Play Integrity”** panel follows. Until the keys are added, the app is not shown in
-the catalog.
+the catalog: a warning at the top of the page has two buttons, **Add the keys** and **Switch to “Without SDK”**.
+Use the second one if the SDK is not built into your app.
 
 ![Play Integrity keys and showcase](../images/en/dev-app-keys-showcase.jpg)
 
@@ -268,4 +269,5 @@ In the **“Showcase”** panel press **“Published on Google Play”**. The si
 if it exists, shows the app on the “Launched” page. While Google Play answers “not found”, the mark cannot be
 set: wait an hour after the release and try again. The page is then rechecked daily.
 
-Questions: support@yednamo.com or the [Telegram group](https://t.me/testswap_yednamo).
+Questions: the [Support](https://testswap.yednamo.com/en/support) page in the site menu, in any language. If you cannot sign in, write to
+support@yednamo.com. There is also a [Telegram group](https://t.me/testswap_yednamo).
