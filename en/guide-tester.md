@@ -159,8 +159,9 @@ turn into “join and forget”, and developers would not get real feedback.
 test: Google counts only those who stay in the test. We will email you when you can leave. You can uninstall the
 app in the meantime.
 
-You can leave a test at any time with the button on the test page, but no points are awarded. You can return to
-the same app once.
+You can leave a test at any time with the button on the test page, but no points are awarded. If you
+leave by the end of day 3 and before the first check-in, for example because the app does not install, the test does not
+count as not completed in your profile. You can return to the same app once.
 
 Questions: the [Support](https://testswap.yednamo.com/en/support) page in the site menu, in any language. If you cannot sign in, write to
 support@yednamo.com. There is also a [Telegram group](https://t.me/testswap_yednamo).

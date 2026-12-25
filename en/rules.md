@@ -19,6 +19,8 @@
   closed without points and the spot frees up for another tester. A warning email is sent on day 2. Such a case
   does not count as a failed test in the tester’s reliability. The developer can turn this off in the app settings;
   then they remove testers who never started manually, at any time.
+- Leaving before the developer grants access, or by the end of day 3 with no check-in (for example, the app does not
+  install), does not count as a not completed test either. You can return to an app once.
 - Feedback: at least 80 characters, from day 1; after day 14 there are 3 more days to write it. If there is no
   feedback by the end of day 17, the test is closed as not completed and no points are awarded.
 - After the test is completed, do not leave the Google testers group or opt out of the test on Google Play until
@@ -47,7 +49,7 @@ There are no ratings or stars. Everyone’s profile (the name in the dashboard, 
 it) shows facts only: for a tester, completed and not completed tests, accepted and rejected feedback, reports; for
 a developer, apps, testers who completed, how fast feedback decisions and chat replies are, feedback accepted
 automatically through silence, reports. Tests not completed through no fault of the tester (the developer did not
-grant access, closed the app, or the participation was closed because the app was never opened within 3 days) do not count.
+grant access, closed the app, or the participation was closed because the app was never opened within 3 days) do not count, and neither does leaving by day 3 before the first check-in.
 If a tester returned to an app after leaving, only the latest participation counts: someone who came back and
 completed the test gets no minus for the first attempt.
 
