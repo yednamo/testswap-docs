@@ -58,7 +58,9 @@ Fill in the form.
 ![Form: access and verification](../images/en/dev-new-2.jpg)
 
 - **Access to the closed test**: choose **Google Group** and paste the group address or link from step 2. “Email
-  list” means you add every tester’s email in Play Console by hand, and only then their test starts. The email
+  list” means you add every tester’s email in Play Console by hand, and only then their test starts. No group yet?
+  Choose “Email list” and press **“Create a group”**: the form shows the 4 steps. What you type is kept in your
+  browser for up to 7 days, so you can open Google and come back. The email
   and the “Access granted” button are in the app dashboard and in your chat with the tester. Until someone starts
   testing, you can switch from the email list to Google Group: open “Edit”, choose the group and save. The tests of
   those who were waiting start at once, so add the group in Play Console first.
