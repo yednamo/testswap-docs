@@ -49,7 +49,7 @@ There are no ratings or stars. Everyone’s profile (the name in the dashboard, 
 it) shows facts only: for a tester, completed and not completed tests, accepted and rejected feedback, reports; for
 a developer, apps, testers who completed, how fast feedback decisions and chat replies are, feedback accepted
 automatically through silence, reports. Tests not completed through no fault of the tester (the developer did not
-grant access, closed the app, or the participation was closed because the app was never opened within 3 days) do not count, and neither does leaving by day 3 before the first check-in.
+grant access, removed the tester, closed the app, or the participation was closed because the app was never opened within 3 days) do not count, and neither does leaving by day 3 before the first check-in.
 If a tester returned to an app after leaving, only the latest participation counts: someone who came back and
 completed the test gets no minus for the first attempt.
 
