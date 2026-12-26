@@ -36,7 +36,7 @@ test”**. The site remembers your time zone: test days are counted in it.
 
 You can run up to 20 tests at a time, even as a newcomer. Your level
 grows with every completed test and is shown on your profile. Some developers only accept testers who have completed
-at least one test: newcomers do not see such apps in the catalog.
+at least one test: newcomers see such apps in the catalog with a lock.
 
 ## 4. Join the Google testers group
 
