@@ -248,7 +248,7 @@ see who did not finish and why. They do not take up places in the test.
   partial test (at least 7 checked-in days, feedback, did not leave) you pay 1 point for each checked-in day above 2
   instead of 10.
 - **Experienced testers only**: a checkbox in the app settings. Then only testers who have completed at least one
-  test can join; newcomers will not see the app in the catalog. Recruiting may be slower.
+  test can join; newcomers will see the app in the catalog with a lock. Recruiting may be slower.
 - **Phone notifications**: “Settings” → “Turn on for this phone” (in Chrome on Android). You will get testers’
   messages and news about new testers.
 - **Remove from test**: if a tester did not install the app. One who has already checked in can be removed only

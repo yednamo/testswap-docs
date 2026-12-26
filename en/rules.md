@@ -37,8 +37,8 @@
   Rewarding ratings or reviews on Google Play is against Google’s rules.
 - At a time: a tester can run up to 20 tests at any level; a developer can
   have up to 3 open apps.
-- A developer can accept only experienced testers (at least one completed test) for an app: newcomers then do not see
-  this app in the catalogue.
+- A developer can accept only experienced testers (at least one completed test) for an app: newcomers then see
+  this app in the catalogue with a lock and cannot join.
 - If a developer deletes their Yednamo account, their apps are closed and the running tests end without points;
   already completed tests and awarded points are kept.
 - Points have no monetary value and cannot be exchanged for money.
