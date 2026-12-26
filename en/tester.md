@@ -62,7 +62,7 @@ conversation. The chat does not replace feedback: points are awarded only for fe
 
 ## Limits
 
-- How many tests you can run at a time depends on your level: from 10 for a newcomer to 20 (see [Rules and points](rules.md#tester-levels)).
+- You can run up to 20 tests at a time at any level (see [Rules and points](rules.md#tester-levels)).
 - You can leave a test at any time, but you will not get points for it.
 - You can return to the same app once if you left on your own, did not open the app within 3 days, or the developer
   did not grant access within 7 days. The test then starts over: a new 14 days, earlier check-ins do not count.

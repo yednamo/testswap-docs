@@ -34,7 +34,7 @@ test”**. The site remembers your time zone: test days are counted in it.
 
 ![App page](../images/en/app-join.jpg)
 
-How many tests you can run at a time depends on your level: a newcomer gets 10, then 12, 15 and up to 20. The level
+You can run up to 20 tests at a time, even as a newcomer. Your level
 grows with every completed test and is shown on your profile. Some developers only accept testers who have completed
 at least one test: newcomers do not see such apps in the catalog.
 
