@@ -35,7 +35,7 @@
   3 days passed without a decision) gives the tester 1 point from the developer and 1 point from the site (the site
   bonus is for the first 3 tasks of a test). Task points are awarded when the test ends (fully or partially).
   Rewarding ratings or reviews on Google Play is against Google’s rules.
-- At a time: how many tests a tester can run depends on their level (from 10 to 20, see “Levels”); a developer can
+- At a time: a tester can run up to 20 tests at any level; a developer can
   have up to 3 open apps.
 - A developer can accept only experienced testers (at least one completed test) for an app: newcomers then do not see
   this app in the catalogue.
@@ -56,14 +56,14 @@ completed the test gets no minus for the first attempt.
 ### Tester levels
 
 The level comes from completed tests and the share of completed tests among all of them (tests not completed through
-no fault of the tester do not count). The level sets how many tests you can run at a time. The limits are generous
+no fault of the tester do not count). You can run up to 20 tests at a time at any level. This limit is generous
 while there are few developers and may go down later.
 
 | Level | Condition | Tests at a time | Site bonus for a full test |
 |---|---|---|---|
-| Newcomer | no completed test yet | 10 | — |
-| Member | 1 completed test | 12 | — |
-| Experienced | 5 completed and at least 80% completed | 15 | — |
+| Newcomer | no completed test yet | 20 | — |
+| Member | 1 completed test | 20 | — |
+| Experienced | 5 completed and at least 80% completed | 20 | — |
 | Reliable | 10 completed and at least 90% completed | 20 | +2 |
 | Veteran | 25 completed and at least 90% completed | 20 | +2 |
 
