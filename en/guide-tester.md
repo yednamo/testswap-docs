@@ -14,8 +14,8 @@ Do everything from the phone you will install the app on: links then open straig
 Open https://testswap.yednamo.com/en and press **“Sign in”**. Sign-in is via Google (Yednamo ID). Use the Google
 account that is set up in Google Play on your phone: that is the account Google must see in the testers group.
 
-Until you start your first test, the home page and the **“My tests”** tab show the app that needs testers the
-most right now, with a **“Start testing”** button. To get such tips by email, turn on “Tips for
+Until you start your first test, the home page and the **“My tests”** tab show an app that needs testers,
+with a **“Start testing”** button. To get such tips by email, turn on “Tips for
 newcomers” in the settings.
 
 ## 2. Pick an app in the catalog
@@ -24,6 +24,10 @@ The **“Catalog”** tab. A card shows the category, the verification mode (“
 points the test gives, the minimum Android version, the app languages and how many places are left. The filters at
 the top help you choose, including “App language”: it shows apps in your language, apps without text and apps whose
 languages are not set yet.
+
+
+At the top, in a frame, are the apps of developers who test others themselves (3 or more apps by other people).
+Below are those who test one or two, then the rest. In each block, the app that lacks the most testers comes first.
 
 ![App catalog](../images/en/catalog.jpg)
 
