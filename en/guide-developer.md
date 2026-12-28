@@ -109,6 +109,18 @@ The decryption key is stored encrypted and never shown again. More:
 [SDK](sdk.md#1-play-integrity-keys) and
 [Google’s documentation](https://developer.android.com/google/play/integrity/classic).
 
+
+### How to move up in the catalog
+
+Your place in the catalog depends on whether you test others. The card at the top of the **“My apps”** page shows
+where your apps are now and what to do to move up.
+
+- **3 or more tests of other people's apps**: the top block with a frame. We suggest these apps to newcomers first.
+- **1–2 tests**: the middle block.
+- **None**: the “Other apps” block at the bottom.
+
+A test counts from your first check-in while you have missed no more than 2 days. A finished test counts for 30 more
+days. If the developer removed you or closed the app, the test also counts for 30 days.
 ## 5. SDK: where to get it and how to add it
 
 The SDK is needed only for the **“With SDK”** mode. It is a small open-source library (MIT).
