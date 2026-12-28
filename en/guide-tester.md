@@ -28,6 +28,7 @@ languages are not set yet.
 
 At the top, in a frame, are the apps of developers who test others themselves (3 or more apps by other people).
 Below are those who test one or two, then the rest. In each block, the app that lacks the most testers comes first.
+
 ![App catalog](../images/en/catalog.jpg)
 
 ## 3. Press “Join the test”
