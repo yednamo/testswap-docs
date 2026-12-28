@@ -244,8 +244,9 @@ see who did not finish and why. They do not take up places in the test.
 
 ![Testers in the dashboard](../images/en/dev-app-testers.jpg)
 
-- **Feedback**: press “Accept” or “Reject” with an explanation. Without a decision within 3 days it is accepted
-  automatically.
+- **Feedback** is on its own tab at the top of the app page. Feedback waiting for your decision comes first: press
+  “Accept” or “Reject” with an explanation. Without a decision within 3 days it is accepted automatically; the exact
+  deadline is shown below it. If you turned on phone notifications in the settings, you will be notified about new feedback.
 - **Messages**: the button next to a tester opens a private chat (one person is one row on the “Messages” page, and
   conversations about different apps with them are tabs). All conversations are on the “Messages” page
   (the envelope in the header).
