@@ -139,6 +139,11 @@ open their profile and press **“Write”**: they get a request, and the chat s
 can pin a chat, turn off its notifications, give the person your own name or block them. Report an offensive message
 with the flag next to it.
 
+**Edit or delete a message.** Until your message has been read, there is a “⋯” button next to it with “Edit” and
+“Delete”. Once it is read (✓✓), the button disappears. In the test chat and support, an email with the text usually goes
+out 10–15 minutes after an unread message, and from then on the message can’t be changed. An answer to a developer’s
+task can’t be edited or deleted.
+
 **The bell** next to the chat list opens the email settings: emails about tests are on, the rest you turn on yourself.
 
 ![My tests](../images/en/my-tests.jpg)

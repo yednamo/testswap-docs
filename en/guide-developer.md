@@ -249,7 +249,7 @@ see who did not finish and why. They do not take up places in the test.
   deadline is shown below it. If you turned on phone notifications in the settings, you will be notified about new feedback.
 - **Messages**: the button next to a tester opens a private chat (one person is one row on the “Messages” page, and
   conversations about different apps with them are tabs). All conversations are on the “Messages” page
-  (the envelope in the header).
+  (the envelope in the header). You can edit or delete your own unread message with the “⋯” button next to it.
 - **Tasks for testers**: the panel above the list. Write what to check (for example, after releasing a new version),
   tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test gets the task as a phone
   notification or an email. Below you see who has done it, who has a problem and who has not answered. You can send
