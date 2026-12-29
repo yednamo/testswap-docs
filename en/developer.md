@@ -75,9 +75,10 @@ Useful when testers use the app but have not linked it to the site: Google count
 - **Remove from test**: e.g. if a tester did not install the app. A tester who has already checked in can be removed
   only until day 3 of the test inclusive; one who never opened the app, at any time. The reason is saved as a report.
 - **Pause**: no new testers join, current tests continue.
-- **Close app**: do this only after you have applied in Play Console. Until then testers are asked not to leave the
-  Google group (Google only counts testers opted in for the last 14 days). After closing, everyone who tested gets
-  an email saying they can leave the group.
+- **Close app**: do this only after Google has approved your application. Until then Google may ask you to keep
+  testing, so testers are asked not to leave the group. If some tests are still running, they stop: testers get 1 point
+  for each checked-in day (up to 10) and have 3 days to write feedback, and you are charged the same. You see the amount
+  before you confirm. After closing, everyone who tested learns that they can leave the group.
 
 If you delete your Yednamo account, your apps are closed and the running tests end without awarding points;
 already completed tests and awarded points are kept.
