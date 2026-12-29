@@ -160,13 +160,18 @@ levels get another **+2** from the site for every full test. Points are needed t
 and wrote feedback, you get **1 point for each checked-in day above 2** (7 days — 5 points, 11 days — 9), plus +2 for
 accepted feedback. On your profile such a test counts as not completed.
 
+**The developer closed the app early.** You get **1 point for each checked-in day** right away (up to 10). Then you have
+3 days to write feedback: from 7 checked-in days, accepted feedback adds +2. With 12 checked-in days and feedback, the
+test counts as fully completed. Such a closing does not affect your reputation.
+
 Why no points just for staying in the group: for production access Google only requires testers to stay opted in to
 the closed test for 14 days in a row. But TestSwap points are earned for using the app: otherwise the service would
 turn into “join and forget”, and developers would not get real feedback.
 
 **Do not leave the Google group and do not opt out of the test on Google Play** until the developer closes the
 test: Google counts only those who stay in the test. We will email you when you can leave. You can uninstall the
-app in the meantime.
+app in the meantime. The “My tests” page shows next to each finished test whether you can leave yet. Once you have
+left, press “I have left” on the test page and the mark disappears.
 
 You can leave a test at any time with the button on the test page, but no points are awarded. If you
 leave by the end of day 3 and before the first check-in, for example because the app does not install, the test does not

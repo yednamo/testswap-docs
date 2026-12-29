@@ -119,7 +119,8 @@ where your apps are now and what to do to move up.
 - **None**: the “Other apps” block at the bottom.
 
 A test counts from your first check-in while you have missed no more than 2 days. A finished test counts for 30 more
-days. If the developer removed you or closed the app, the test also counts for 30 days.
+days. If the developer removed you, the test also counts for 30 days; if they closed the app
+early, it counts from 7 checked-in days.
 
 ## 5. SDK: where to get it and how to add it
 
@@ -266,8 +267,10 @@ see who did not finish and why. They do not take up places in the test.
   messages and news about new testers.
 - **Remove from test**: if a tester did not install the app. One who has already checked in can be removed only
   until day 3.
-- **Pause** stops recruiting, running tests continue. **Close app** — only after applying in Play Console: until
-  then testers stay in the group, because Google counts only those in the test for the last 14 days.
+- **Pause** stops recruiting, running tests continue. **Close app** — only after Google has approved your
+  application. Until then Google may ask you to keep testing, and after closing people leave the group.
+  If some tests are still running, they stop: testers get 1 point for each checked-in day (up to 10) and have 3 days
+  to write feedback, and you are charged the same. The site shows the exact amount before you confirm.
 
 ## 7. Google’s questionnaire
 

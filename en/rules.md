@@ -26,6 +26,12 @@
 - After the test is completed, do not leave the Google testers group or opt out of the test on Google Play until
   the developer closes the app on the website: Google only counts testers who stay opted in. When the developer
   closes the test, you get an email saying you can leave.
+- Early closing: a developer closes the app once Google has approved the application or if no application is needed.
+  Tests still running stop. The tester gets 1 point for each checked-in day, up to 10, missed days are not deducted,
+  and the developer pays the same. There are 3 more days for feedback; from 7 checked-in days, accepted feedback gives
+  2 points. 12 checked-in days and feedback make a fully completed test. Those with no check-ins or waiting for access
+  are closed without points. Task answers sent before closing are paid, with the site bonus from 7 days.
+  Closing does not affect the tester’s reputation. This is more than for a partial test because the tester did not stop it.
 - Feedback without the developer’s decision for 3 days is accepted automatically. Rejected feedback can be rewritten
   once; a second rejection is reviewed by a moderator, who can revoke the test and refund the points.
 - Partial test: if more than 2 days were missed but at least 7 were checked in, the tester did not leave and wrote
