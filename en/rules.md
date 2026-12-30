@@ -16,7 +16,7 @@
   (installed from Google Play by this account, certified device). In SDK mode only the SDK checks in days;
   there is no manual check-in on the website for such tests.
 - If there is no check-in by the end of day 3 (in SDK mode: no confirmed installation), the participation is
-  closed without points and the spot frees up for another tester. A warning email is sent on day 2. Such a case
+  closed without points and the spot frees up for another tester. Such a case
   does not count as a failed test in the tester’s reliability. The developer can turn this off in the app settings;
   then they remove testers who never started manually, at any time.
 - Leaving before the developer grants access, or by the end of day 3 with no check-in (for example, the app does not
@@ -25,7 +25,7 @@
   feedback by the end of day 17, the test is closed as not completed and no points are awarded.
 - After the test is completed, do not leave the Google testers group or opt out of the test on Google Play until
   the developer closes the app on the website: Google only counts testers who stay opted in. When the developer
-  closes the test, you get an email saying you can leave.
+  closes the test, “My tests” shows that you can leave.
 - Early closing: a developer closes the app once Google has approved the application or if no application is needed.
   Tests still running stop. The tester gets 1 point for each checked-in day, up to 10, missed days are not deducted,
   and the developer pays the same. There are 3 more days for feedback; from 7 checked-in days, accepted feedback gives

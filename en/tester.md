@@ -28,11 +28,11 @@ Sign in at https://testswap.yednamo.com with Google (Yednamo ID). One account wo
      and the test counts only after the installation is confirmed.
    - **Without SDK**: press “I opened the app today” on the test page.
    If the app is still not opened by the end of day 3 (no check-in at all), the participation closes by itself and
-   the spot goes to another tester. We warn you by email on day 2.
+   the spot goes to another tester.
 5. From day 1, write feedback (at least 80 characters): what you liked, what you didn’t, what broke, what was unclear.
    If something is unclear from the start, that is already feedback; no need to wait.
 6. After the test is completed, do not leave the Google testers group or opt out of the test on Google Play until
-   the developer closes the test: Google only counts testers who stay in the test. We will email you when you can
+   the developer closes the test: Google only counts testers who stay in the test. “My tests” will show when you can
    leave. You can uninstall the app meanwhile.
 
 ## When a test counts
@@ -54,8 +54,7 @@ rejects your rewritten feedback too, a TestSwap moderator reviews it.
 ## Messages to the developer
 
 The test page has a private chat with the developer: questions about installing, signing in, unclear parts of the app.
-Messages appear instantly, without reloading the page. If you have not read a reply within 10 minutes, you get an
-email (at most once an hour per conversation). You can write while the test is running and for 7 more days after it
+Messages appear instantly, without reloading the page. You can write while the test is running and for 7 more days after it
 ends; after that the conversation is read-only. One message is up to 2000 characters, at most 30 messages per hour.
 Nobody sees contact details, only names. For abuse or spam there is a “Report” button: a moderator reviews the
 conversation. The chat does not replace feedback: points are awarded only for feedback on the test page.
@@ -70,9 +69,6 @@ conversation. The chat does not replace feedback: points are awarded only for fe
 
 ## Reminders
 
-If you haven’t opened the app today, you get an email after 7 pm your time. You can turn reminders off
-for a single test or entirely in settings, and via the link in the email.
-
-Reminders, chat messages and tasks from the developer can also come as phone notifications: Settings → “Turn on for
-this phone” (in Chrome on Android). Notifications and emails are turned on separately; the checkbox on the test page
-turns off both for that test.
+The 7 pm reminder, chat messages and tasks from the developer can come as phone notifications: Settings → “Turn on for
+this phone” (in Chrome on Android). The checkbox on the test page turns off reminders for that test
+only.

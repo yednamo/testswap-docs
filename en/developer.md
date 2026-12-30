@@ -14,7 +14,7 @@ in a row. After that, Play Console shows a questionnaire about the test and you 
      TestSwap checks the group as soon as you paste the link in the app form.
      In Play Console: Closed testing → Testers → add the group address (`name@googlegroups.com`).
      Testers join the group themselves.
-   - **Email list**. Create a tester list in Play Console. When someone joins on TestSwap, you get an email and
+   - **Email list**. Create a tester list in Play Console. When someone joins on TestSwap, you
      see the address in your dashboard: add it to the list and press “Access granted”.
      If access is not granted within 7 days, the participation is closed automatically with no penalty for either side,
      and the tester can join another app.
@@ -57,7 +57,7 @@ confirmed by Play Integrity, without SDK the first check-in). Below, every teste
 first opened the app, days 1–14, check-in source (SDK or manual) and feedback. For the app, the time of the last
 successful Integrity verification and the reason of the last rejection.
 
-A tester who has not opened the app within 3 days is removed automatically (with a warning email on day 2),
+A tester who has not opened the app within 3 days is removed automatically,
 and the spot frees up for someone else. You can turn this off in the app settings (“Free the spot
 automatically…”): the site then only shows “not opened yet”, and you remove testers manually, at any time.
 Useful when testers use the app but have not linked it to the site: Google counts them anyway.
@@ -68,8 +68,7 @@ Useful when testers use the app but have not linked it to the site: Google count
 - **Messages**: a private chat with each tester. The “Messages” page collects conversations across all your apps,
   unread first, each with the app, the tester’s step and test day. The list shows only conversations that already
   have a message; start a conversation with a tester from the app dashboard, where every tester has a
-  “Messages” button. Messages are delivered instantly; if the recipient has not read one within 10 minutes, they get
-  an email (at most once an hour per conversation). You can write to a tester while their participation exists; a
+  “Messages” button. Messages are delivered instantly. You can write to a tester while their participation exists; a
   tester can write while the test is running and for 7 more days after. Up to 2000 characters, at most 30 messages
   per hour. The “Report” button sends the conversation to a moderator.
 - **Remove from test**: e.g. if a tester did not install the app. A tester who has already checked in can be removed
@@ -98,7 +97,7 @@ the test starts over for them, and the dashboard shows both participations. A te
   live, try again in an hour. An app in open testing passes the check because its page is public. If the check
   itself failed (Google did not answer), try again later.
 - After that the page is checked daily. A single Google Play hiccup changes nothing; if the page is missing for more
-  than 36 hours in a row (two checks), the app leaves the showcase and you get an email. Once it is back on Google
+  than 36 hours in a row (two checks), the app leaves the showcase. Once it is back on Google
   Play, press “Published on Google Play” again. The time of the last check is shown in the “Showcase” panel. If the
   app is published but the check does not see it (for example, it is not available in Europe, where the server
   checks from), write to support@yednamo.com.
