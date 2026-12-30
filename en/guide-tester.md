@@ -15,8 +15,8 @@ Open https://testswap.yednamo.com/en and press **“Sign in”**. Sign-in is via
 account that is set up in Google Play on your phone: that is the account Google must see in the testers group.
 
 Until you start your first test, the home page and the **“My tests”** tab show an app that needs testers,
-with a **“Start testing”** button. To get such tips by email, turn on “Tips for
-newcomers” in the settings.
+with a **“Start testing”** button. If the settings have a “Tips for
+newcomers” checkbox, you can get such tips by email too.
 
 ## 2. Pick an app in the catalog
 
@@ -57,7 +57,7 @@ test page and press **“I joined the group”**: the developer sees that you ar
 ![Google Group page: the “Join group” button and the access message (Ukrainian interface)](../images/google-group.jpg)
 
 If the app uses an **email list** instead of a group, there is no step 1: the developer adds your email in Play
-Console, and the test starts when they confirm access (you get an email). If there is no access for 7 days,
+Console, and the test starts when they confirm access. You will see it in “My tests”. If there is no access for 7 days,
 the participation closes without a penalty.
 
 **Step 2. Accept the testing invitation on Google Play.** Press **“Open”**: the Google Play “Become a tester”
@@ -91,13 +91,13 @@ on the test page, on that same phone: the app opens and receives your tag.
 
 If the test started at 18:00 or later in your time zone, the first day is the next one. You can miss at most 2
 days. If the app has not been opened by the end of day 3, the participation closes on its own and the spot goes
-to someone else (a warning email comes on day 2). In the evening, if the day is not checked in yet, the site
-reminds you by email or with a phone notification.
+to someone else. “My tests” shows what is not checked in yet today. To avoid forgetting, turn on phone
+notifications.
 
 **Phone notifications.** On your phone, open **“Settings”** in Chrome (the menu with your name at the top), press
 **“Turn on for this phone”**, then **“Allow”**. No separate app is needed. There you can also choose what to
 receive (the 19:00 reminder, chat messages, tasks, test changes) and try it with **“Send a test one”**.
-Notifications do not work on iPhone yet; emails still do.
+Notifications do not work on iPhone yet.
 
 **Tasks from the developer.** The developer may ask you to check something, for example a new version: a **“Task
 from the developer”** card appears on the test page. Check it and press **“Done”** or **“There is a problem”** (then
@@ -121,7 +121,7 @@ Without a decision within 3 days it is accepted automatically.
 **When to write.** You can write feedback at any time during the test. If there is none after day 14, you have 3 more days
 (days 15–17), provided the app was opened on at least 7 days. You can change the feedback until the developer accepts it or
 the test ends. If the feedback is already there, the test is settled right after day 14, so add your overall impressions
-before that. If there is no feedback, the site reminds you by email or phone notification on the evening of day 15.
+before that. If there is no feedback, you get a phone notification on the evening of day 15, if you turned them on.
 
 ## 8. My tests and messages
 
@@ -140,11 +140,11 @@ can pin a chat, turn off its notifications, give the person your own name or blo
 with the flag next to it.
 
 **Edit or delete a message.** Until your message has been read, there is a “⋯” button next to it with “Edit” and
-“Delete”. Once it is read (✓✓), the button disappears. In the test chat and support, an email with the text usually goes
-out 10–15 minutes after an unread message, and from then on the message can’t be changed. An answer to a developer’s
+“Delete”. Once it is read (✓✓), the button disappears. In the test chat and support, a message also can’t be
+changed once an email with its text has been sent. An answer to a developer’s
 task can’t be edited or deleted.
 
-**The bell** next to the chat list opens the email settings: emails about tests are on, the rest you turn on yourself.
+**The bell** next to the chat list opens the notification settings.
 
 ![My tests](../images/en/my-tests.jpg)
 
@@ -169,7 +169,7 @@ the closed test for 14 days in a row. But TestSwap points are earned for using t
 turn into “join and forget”, and developers would not get real feedback.
 
 **Do not leave the Google group and do not opt out of the test on Google Play** until the developer closes the
-test: Google counts only those who stay in the test. We will email you when you can leave. You can uninstall the
+test: Google counts only those who stay in the test. You can uninstall the
 app in the meantime. The “My tests” page shows next to each finished test whether you can leave yet. Once you have
 left, press “I have left” on the test page and the mark disappears.
 

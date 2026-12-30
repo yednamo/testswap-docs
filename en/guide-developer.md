@@ -252,8 +252,8 @@ see who did not finish and why. They do not take up places in the test.
   conversations about different apps with them are tabs). All conversations are on the “Messages” page
   (the envelope in the header). You can edit or delete your own unread message with the “⋯” button next to it.
 - **Tasks for testers**: the panel above the list. Write what to check (for example, after releasing a new version),
-  tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test gets the task as a phone
-  notification or an email. Below you see who has done it, who has a problem and who has not answered. You can send
+  tick “Ask for a screenshot” if you need one, and send. Everyone currently taking the test sees the task on the site,
+  and those who turned on notifications also get it on their phone. Below you see who has done it, who has a problem and who has not answered. You can send
   one task a day. Each answer has an **“Accept”** button: the tester gets 1 point from you and 1 point from the site
   (the site bonus covers the first 3 tasks of a test) when they finish the test. Without your decision the answer is
   accepted automatically after 3 days. So do not ask for Google Play ratings or reviews: rewarding them breaks
